@@ -8,14 +8,14 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://xltv123.github.io/bds.html#interactive"><img width="100%" src="assets/bridge.jpg" alt="Bridge Defect Scoper: a detected crack in a concrete surface"></a><br>
-<strong>Bridge Defect Scoper</strong><br>
+<strong><a href="https://xltv123.github.io/bds.html">Bridge Defect Scoper</a></strong><br>
 Built a multi-agent system for bridge inspection reports.<br>
 <strong>91.36% end-to-end score · 437/437 numbers traceable</strong><br>
 <a href="https://xltv123.github.io/bds.html#interactive">Trace a report</a> · <a href="https://xltv123.github.io/bds.html#cross-ai">IEEE BigData 2026 MMAI ↗</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://xltv123.github.io/clinical.html#interactive"><img width="100%" src="assets/clinical.jpg" alt="Illustration of an uncertain handwritten date flagged for review"></a><br>
-<strong>Clinical Trial Packet Checker</strong><br>
+<strong><a href="https://xltv123.github.io/clinical.html">Clinical Trial Packet Checker</a></strong><br>
 Led document ingestion and extraction (OCR + LoRA).<br>
 <strong>80 synthetic packets · 0 cleared in error · 34 referred</strong><br>
 GMU × Nytel Capstone · <a href="https://xltv123.github.io/clinical.html#interactive">Try the review workflow ↗</a>
@@ -31,7 +31,7 @@ Built and flew a custom multirotor with GMU MIX.<br>
 </td>
 <td width="50%" valign="top">
 <a href="https://xltv123.github.io/recovery.html#interactive"><img width="100%" src="assets/recovery.jpg" alt="Illustration of two robots planning routes to recover data and return to base"></a><br>
-<strong>Multi-Robot Data Recovery</strong><br>
+<strong><a href="https://xltv123.github.io/recovery.html">Multi-Robot Data Recovery</a></strong><br>
 Solo project · Robots return in time to upload data.<br>
 <strong>100 unseen simulation maps · 0 stranded packets</strong><br>
 <a href="https://xltv123.github.io/recovery.html#interactive">Run the simulation ↗</a>
